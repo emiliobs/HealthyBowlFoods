@@ -1,0 +1,6 @@
+@HealthyBowlFoods.Api_HostAddress = http://localhost:5104
+
+GET {{HealthyBowlFoods.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

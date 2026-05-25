@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="HealthyBowlFoods.Api/HealthyBowlFoods.Api.csproj" />
+  <Project Path="HealthyBowlFoods.Application/HealthyBowlFoods.Application.csproj" />
+  <Project Path="HealthyBowlFoods.Domain/HealthyBowlFoods.Domain.csproj" />
+  <Project Path="HealthyBowlFoods.Infrastructure/HealthyBowlFoods.Infrastructure.csproj" />
+  <Project Path="HealthyBowlFoods.UI/HealthyBowlFoods.UI.csproj" />
+</Solution>
